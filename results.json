@@ -1,0 +1,22 @@
+{
+ "trials": 300,
+ "lines per run": 10000,
+ "lines that differ with a plain ==, %": 100.0,
+ "causes planted": 621,
+ "causes named, %": 95.7,
+ "by kind, %": {
+  "rate": 100.0,
+  "sign": 98.2,
+  "thousands": 98.4,
+  "cap": 81.0,
+  "dropped": 100.0
+ },
+ "wrong causes named": 0,
+ "exact list of causes, % by number planted": {
+  "1": 100.0,
+  "2": 93.8,
+  "3": 81.2
+ },
+ "lines left without a cause, mean": 12.1,
+ "seconds per comparison": 0.02
+}
